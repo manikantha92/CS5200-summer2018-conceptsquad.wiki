@@ -9,3 +9,4 @@ Step 8: Select seats
 Step 9: Click on check out
 Step 10: Make payment
 Step 11: View confirmation with movie details and payment information.
+Step 12: Logout
