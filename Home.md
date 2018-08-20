@@ -1,11 +1,8 @@
 Welcome to the CS5200-summer2018-conceptsquad wiki!
 
 
-Link to Installation and Configuration on Github *
-Provide a link to a Github Wiki page with detailed instructions on how to compile, configure and run your project on our local machines. This might include an SQL script that can be used to recreate your database schema and data, perhaps exported from your local or remote database. If your project is hosted (and working) on a remote hosted server, then this step is not needed, but if your project is not running remotely, it will be very difficult for us to verify your project without these detailed steps
-
-
 How to compile, configure and run project locally - 
+
 1. Clone git repository locally - https://github.com/manikantha92/CS5200-summer2018-conceptsquad
 2. Import the project into STS.
 3. Connect to RDS using MYSQL Workbench and update credentials in application.properties file.
